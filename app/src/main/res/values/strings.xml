@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">bank</string>
+    <string name="Safest_way_to_pay"> Safest Way To Pay</string>
+    <string name="SignUp"> SignUp</string>
+    <string name="login">Login</string>
+    <string name="Enter_name">Enter Name</string>
+    <string name="Enter_Password">Enter Password</string>
+    <string name="forgot_password">Forgot Password</string>
+</resources>
